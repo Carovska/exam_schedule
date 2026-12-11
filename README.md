@@ -26,6 +26,9 @@ Exam Schedule is a Flutter application developed to help students organize and k
 
 ## Screenshots
 ### home_screem
+![Home Screen](home_screen.png)
+
 ### exam_details
+![Exam Details](exam_details.png)
 
 233212
